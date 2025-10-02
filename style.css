@@ -1,0 +1,73 @@
+div.relative {
+  position: relative;
+
+  color: antiquewhite;
+
+  background-color: violet;
+
+  margin: 50px;
+
+  padding: 30px;
+
+  border: solid;
+
+  border-radius: 10px;
+
+  max-width: 100%;
+}
+
+div.absolute {
+  position: absolute;
+
+  background-color: green;
+
+  color: antiquewhite;
+
+  margin: 150px;
+
+  border: solid;
+
+  padding: 60px;
+
+  top: 0px;
+
+  right: 60px;
+}
+
+div.sticky {
+  position: sticky;
+
+  background-color: blue;
+
+  border: dotted;
+
+  color: aliceblue;
+
+  top: 0px;
+
+  padding: 5px;
+}
+
+div.fixed {
+  position: fixed;
+
+  bottom: 80px;
+
+  background-color: rgb(103, 168, 17);
+
+  color: antiquewhite;
+
+  border: double;
+
+  bottom: 16px;
+
+  right: 10px;
+
+  padding: 30px;
+}
+
+body {
+  height: 2000px;
+
+  background-color: brown;
+}
